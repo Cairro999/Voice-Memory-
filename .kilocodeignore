@@ -1,0 +1,10 @@
+# Kilo context ignore patterns
+# Exclude large skill/data directories from tool fetch/context injection
+.agents/skills/
+.agents/skills/**/*
+!.agents/skills/SKILL.md  # Keep main skill index if needed
+.git/
+node_modules/
+.browser/
+*.log
+*.cache
